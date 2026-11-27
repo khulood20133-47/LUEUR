@@ -1,0 +1,361 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/*Font Family
+font-family: "Cormorant Garamond", serif;
+font-family: "DM Sans", sans-serif;
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #FAF7F0;
+    color: #3A2F2C;
+    font-family: 'DM Sans', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Cormorant Garamond", serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #F1E8DD;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #3A2F2C;
+    padding: 5px 9px;
+}
+
+nav a:hover {
+    background-color: #D6BDB4;
+    border-radius: 13px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    background-color: #F1E8DD;
+    padding: 25px 40px;
+}
+
+footer p {
+    margin: auto 0;
+}
+
+footer p:nth-of-type(1) {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 30px;
+}
+
+
+/* Home */
+.hero {
+    background-image: url("img/Hero.png");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 50px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    max-width: 400px;
+    margin: 15px 0;
+}
+
+.hero a {
+    background-color: #D6BDB4;
+    color: #3A2F2C;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 40px;
+}
+
+.home div {
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    grid-template-areas:
+        "lash brow gel";
+    gap: 25px;
+    padding: 20px 50px 60px;
+}
+
+.home div section:nth-of-type(1) {
+    grid-area: lash;
+}
+
+.home div section:nth-of-type(2) {
+    grid-area: brow;
+}
+
+.home div section:nth-of-type(3) {
+    grid-area: gel;
+}
+
+.home div img {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+}
+
+.home div h3 {
+    text-align: center;
+    font-size: 26px;
+}
+
+.title {
+    text-align: center;
+    font-size: 36px;
+    margin: 50px 0 10px;
+}
+
+
+/* Products */
+.products {
+    display: grid;
+    grid-template-columns: 4fr 4fr 4fr;
+    grid-template-areas:
+        "title title title"
+        "lash brow gel";
+    gap: 25px;
+    padding: 20px 50px 60px;
+}
+
+.products .title {
+    grid-area: title;
+}
+
+.products section:nth-of-type(1) {
+    grid-area: lash;
+}
+
+.products section:nth-of-type(2) {
+    grid-area: brow;
+}
+
+.products section:nth-of-type(3) {
+    grid-area: gel;
+}
+
+.products section {
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.products img {
+    width: 100%;
+    display: block;
+}
+
+.products h3 {
+    font-size: 26px;
+}
+
+
+/* About Us */
+.about {
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    grid-template-areas:
+        "photo story"
+        "title title"
+        "simple quality";
+    gap: 30px;
+    padding: 20px 50px 60px;
+}
+
+.about img {
+    grid-area: photo;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.about section:nth-of-type(1) {
+    grid-area: story;
+    margin: auto 0;
+}
+
+.about .title {
+    grid-area: title;
+}
+
+.about section:nth-of-type(2) {
+    grid-area: simple;
+}
+
+.about section:nth-of-type(3) {
+    grid-area: quality;
+}
+
+.about section:nth-of-type(2),
+.about section:nth-of-type(3) {
+    background-color: #F1E8DD;
+    padding: 30px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.about h3 {
+    font-size: 30px;
+    margin: 0;
+}
+
+.about section h2 {
+    font-size: 36px;
+    margin: 0;
+}
+
+
+/* Contact */
+.contact {
+    display: grid;
+    grid-template-columns: 6fr 6fr;
+    grid-template-areas:
+        "title title"
+        "info photo";
+    gap: 50px;
+    padding: 20px 30px 60px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.contact .title {
+    grid-area: title;
+}
+
+
+.contact section {
+    grid-area: info;
+    background-color: #F1E8DD;
+    padding: 60px 30px;
+    border-radius: 5px;
+    display: block;
+}
+
+
+.contact div {
+    grid-area: photo;
+}
+
+.contact img {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+}
+
+.contact h3 {
+    font-size: 26px;
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+    display: block;
+    text-align: center;
+    padding: 20px;
+}
+ 
+nav ul {
+    justify-content: center;
+    gap: 10px;
+    padding: 0;
+    flex-flow: row wrap;
+}
+
+    .hero {
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    max-width: 100%;
+}
+
+.hero a {
+    margin-top: 20px;
+}
+
+.home div {
+    grid-template-columns: 12fr;
+    grid-template-areas:
+        "lash"
+        "brow"
+        "gel";
+    gap: 20px;
+    padding: 20px;
+}
+
+footer {
+    display: block;
+    text-align: center;
+    padding: 20px;
+}
+
+.products {
+    grid-template-columns: 12fr;
+    grid-template-areas:
+        "title"
+        "lash"
+        "brow"
+        "gel";
+    gap: 20px;
+    padding: 20px;
+}
+
+.about {
+    grid-template-columns: 12fr;
+    grid-template-areas:
+        "photo"
+        "story"
+        "title"
+        "simple"
+        "quality";
+    gap: 20px;
+    padding: 20px;
+}
+
+.about section:nth-of-type(1) {
+    text-align: center;
+}
+
+.contact {
+    grid-template-columns: 12fr;
+    grid-template-areas:
+        "title"
+        "info"
+        "photo";
+    gap: 20px;
+    padding: 20px;
+}
+
+.contact section,
+.contact div {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+}
